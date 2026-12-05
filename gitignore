@@ -1,0 +1,7 @@
+stonic.db
+videos/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
